@@ -20,6 +20,8 @@ Abre dos terminales en la carpeta principal:
 
 - Terminal 1: `npm run dev:api`
 - Terminal 2: `npm run dev`
+- usuario: Mayel
+- contrasena: 123456
 
 Abre la dirección que muestra Vite, normalmente `http://localhost:5173`. La API está en `http://localhost:4000`; puedes comprobar MongoDB en `http://localhost:4000/api/health`.
 
